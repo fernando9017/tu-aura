@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>✨ Tu Aura - Descubre tu energía</title>
+    
+    <!-- SEO -->
+    <meta name="description" content="Descubre el color de tu aura y lo que dice sobre tu energía y personalidad">
+    <meta property="og:title" content="✨ Tu Aura - Descubre tu energía">
+    <meta property="og:description" content="¿De qué color es tu aura? Descúbrelo en 1 minuto">
+    <meta property="og:image" content="https://fernando9017.github.io/tu-aura/preview.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    
+    <div class="app">
+        <!-- VIEW: Intro -->
+        <section id="viewIntro" class="view active">
+            <div class="container">
+                <div class="aura-logo">
+                    <div class="aura-circle"></div>
+                    <span>✨</span>
+                </div>
+                <h1>Tu Aura</h1>
+                <p class="tagline">Descubre el color de tu energía</p>
+                
+                <p class="description">Tu aura refleja tu esencia interior, tus emociones y la energía que proyectas al mundo.</p>
+                
+                <button class="btn btn-glow" onclick="app.start()">
+                    🔮 Descubrir Mi Aura
+                </button>
+                
+                <div class="stats">
+                    ✨ 12,847 auras reveladas
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: Questions -->
+        <section id="viewQuestions" class="view">
+            <div class="container">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                    <span class="progress-text" id="progressText">1/10</span>
+                </div>
+                
+                <div class="question-card" id="questionCard">
+                    <h2 id="questionText">Cargando...</h2>
+                    <div class="options" id="options"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: Analyzing -->
+        <section id="viewAnalyzing" class="view">
+            <div class="container">
+                <div class="analyzing">
+                    <div class="aura-scan">
+                        <div class="scan-ring ring1"></div>
+                        <div class="scan-ring ring2"></div>
+                        <div class="scan-ring ring3"></div>
+                        <span class="scan-icon">🧘</span>
+                    </div>
+                    <h2>Analizando tu energía...</h2>
+                    <p class="analyzing-text" id="analyzingText">Leyendo tu vibración</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIEW: Result -->
+        <section id="viewResult" class="view">
+            <div class="container">
+                <div class="result-card" id="resultCard">
+                    <div class="aura-reveal" id="auraReveal">
+                        <div class="aura-glow" id="auraGlow"></div>
+                        <span class="aura-emoji" id="auraEmoji">✨</span>
+                    </div>
+                    
+                    <div class="aura-name" id="auraName">Tu Aura</div>
+                    <h1 class="aura-color" id="auraColor">Cargando...</h1>
+                    
+                    <p class="aura-meaning" id="auraMeaning">...</p>
+                    
+                    <div class="aura-traits">
+                        <h3>Tu energía atrae:</h3>
+                        <div class="traits-list" id="traitsList"></div>
+                    </div>
+                    
+                    <div class="aura-advice">
+                        <h3>💫 Consejo cósmico:</h3>
+                        <p id="auraAdvice">...</p>
+                    </div>
+                </div>
+                
+                <div class="share-section">
+                    <button class="btn btn-share" onclick="app.share()">
+                        📲 Compartir Mi Aura
+                    </button>
+                    <button class="btn btn-retry" onclick="app.restart()">
+                        🔄 Descubrir de nuevo
+                    </button>
+                </div>
+                
+                <p class="cta-friends">✨ Descubre el aura de tus amigos</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/auras.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
